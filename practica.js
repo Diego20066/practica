@@ -18,4 +18,15 @@ function calificación () {
         alert("😔 Mas suerte a la proxima 😔")
     }
 }
-calificación()
+//calificación()
+
+// Determinar si un año es bisiesto 
+function esBisisesto(){
+    let fecha = parseInt(prompt("Ingrese un año"))
+    if(fecha % 4 === 0 ){
+        alert(fecha + " Es Bisiesto")
+    } else {
+        alert(fecha + " No es Bisiesto")
+    }
+}
+esBisisesto()
